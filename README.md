@@ -70,6 +70,7 @@
 ## 角色卡、世界書與預設（Preset）資源索引
 
 - [SillyTavern Store (sillytavern.store)](https://sillytavern.store/) — 英文與多語系 SillyTavern 角色卡題材目錄、Preset / Worldbook 範本與開箱即聊索引（支援按 Fantasy / Romance / BL / Multi-Character / Dark Romance 篩選）。
+- [SillyTavern UK Handbook (sillytavern.uk)](https://sillytavern.uk/) — 英文國際版 SillyTavern 安裝教學（Windows / macOS）、iPhone & Android 手機連線指南、2026 模型 API 成本試算與 Character.ai / JanitorAI 橫向比較手冊。
 - [香港免安裝與主流平台橫向對比矩陣](https://sillytavern.hk/compare/) — 比較自架 SillyTavern、Velorimi、Character.ai 與 JanitorAI 的門檻、記憶與語言表現。
 
 ---
