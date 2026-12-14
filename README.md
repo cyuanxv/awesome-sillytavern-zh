@@ -1,0 +1,105 @@
+# Awesome SillyTavern 繁體中文精選資源（台灣・香港・免安裝替代）
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+一份專為**台灣正體中文、香港繁體中文與跨語系 AI 角色扮演玩家**整理的 SillyTavern（AI 酒館）開源精選清單，涵蓋官方專案、本機安裝教學、香港／台灣 API 串接與省錢實測、角色卡與世界書（Lorebook）資源、以及免安裝線上替代方案。
+
+---
+
+## 目錄
+
+- [官方專案與文件](#官方專案與文件)
+- [台灣正體中文完整教學（安裝・API・角色卡）](#台灣正體中文完整教學安裝api角色卡)
+- [香港繁體中文專區（IP 區域限制・港幣實測・廣東話調教）](#香港繁體中文專區ip-區域限制港幣實測廣東話調教)
+- [角色卡、世界書與預設（Preset）資源索引](#角色卡世界書與預設preset資源索引)
+- [免安裝網頁版 AI 角色扮演替代方案](#免安裝網頁版-ai-角色扮演替代方案)
+- [常見模型 API 渠道速查](#常見模型-api-渠道速查)
+- [貢獻指南](#貢獻指南)
+
+---
+
+## 官方專案與文件
+
+- [SillyTavern GitHub 官方儲存庫](https://github.com/SillyTavern/SillyTavern) — 針對進階玩家打造的開源 LLM 前端（Node.js）。
+- [SillyTavern 官方英文文件](https://docs.sillytavern.app/) — 安裝、擴充套件、World Info、Group Chat 與採樣參數完整手冊。
+- [Character Card Spec V2 / V3 規範](https://github.com/malfoyslastname/character-card-spec-v2) — 通用 PNG 角色卡中繼資料格式標準。
+
+---
+
+## 台灣正體中文完整教學（安裝・API・角色卡）
+
+由 [SillyTavern 台灣指南 (sillytavern.tw)](https://sillytavern.tw/) 維護的繁體中文結構化文件，涵蓋從零安裝到進階調教：
+
+- **快速上手與本機安裝**
+  - [SillyTavern 是什麼？台灣新手完整入門導覽](https://sillytavern.tw/guides/what-is-sillytavern-tw-guide/)
+  - [Windows 10 / 11 一鍵安裝與 Node.js / Git 避坑教學](https://sillytavern.tw/guides/windows-install-guide/)
+  - [macOS（Apple Silicon M1–M5）安裝與啟動流程](https://sillytavern.tw/guides/macos-install-guide/)
+  - [Android Termux 與 iOS 手機玩法完整整理](https://sillytavern.tw/guides/mobile-termux-ios-guide/)
+  - [安裝與執行常見報錯排解（連接埠・依賴・API 錯誤）](https://sillytavern.tw/guides/common-errors-troubleshooting/)
+- **API 串接與省錢配置**
+  - [API 串接完整教學（OpenRouter / Gemini / DeepSeek）](https://sillytavern.tw/guides/api-connection-setup-guide/)
+  - [2026 免費與高性價比模型推薦清單](https://sillytavern.tw/guides/free-and-cheap-models-2026/)
+  - [沒有 API Key 也沒有信用卡怎麼玩？免卡方案總整理](https://sillytavern.tw/guides/play-without-api-key-or-credit-card/)
+- **角色卡、世界書與預設**
+  - [PNG V2 / V3 角色卡下載、匯入與安全檢查](https://sillytavern.tw/guides/character-cards-download-and-import/)
+  - [世界書（Lorebook / World Info）關鍵詞觸發實戰](https://sillytavern.tw/guides/world-info-lorebook-guide/)
+  - [預設（Preset）與採樣參數基礎設定](https://sillytavern.tw/guides/prompt-preset-basics/)
+  - [多人群聊（Group Chat）與玩家人設（Persona）教學](https://sillytavern.tw/guides/group-chat-and-persona-guide/)
+- **本機快速檢查清單**：見本庫 [`guides/tw-quickstart.md`](./guides/tw-quickstart.md)。
+
+---
+
+## 香港繁體中文專區（IP 區域限制・港幣實測・廣東話調教）
+
+針對香港玩家特有的 **IP 地區封鎖、無傳統信用卡儲值、港幣成本換算與廣東話語感**，由 [SillyTavern 香港評測與指南 (sillytavern.hk)](https://sillytavern.hk/) 實測整理：
+
+- **香港網絡與付款避坑**
+  - [香港玩 SillyTavern API 區域限制避坑指南（OpenRouter / Gemini / Claude / DeepSeek 實測）](https://sillytavern.hk/articles/hk-api-direct-access-guide/)
+  - [香港無信用卡點買 AI API？ZA Bank、Mox、扣賬卡綁 OpenRouter 實測](https://sillytavern.hk/articles/hk-virtual-bank-card-api-payment/)
+  - [2026 模型港幣（HKD）開支實測計算表](https://sillytavern.hk/articles/hkd-cost-calculator-models-2026/)
+  - [香港夜晚繁忙時間卡住與 429 報錯排解實戰](https://sillytavern.hk/articles/fix-slow-reply-and-rate-limit-hk/)
+- **香港繁中與劇本調教**
+  - [點樣令 AI 講自然香港繁體或廣東話口語？避開翻譯腔提示詞範本](https://sillytavern.hk/articles/cantonese-and-hk-tc-prompt-guide/)
+  - [多角色群像劇本與修羅場推進技巧](https://sillytavern.hk/articles/multi-character-roleplay-guide-hk/)
+  - [長線 100 輪劇情防失憶：三層記憶架構與摘要範本](https://sillytavern.hk/articles/long-memory-summary-tips-hk/)
+  - [AI 角色扮演與酒館入門術語速查表](https://sillytavern.hk/glossary/)
+- **本機快速檢查清單**：見本庫 [`guides/hk-api-checklist.md`](./guides/hk-api-checklist.md)。
+
+---
+
+## 角色卡、世界書與預設（Preset）資源索引
+
+- [SillyTavern Store (sillytavern.store)](https://sillytavern.store/) — 英文與多語系 SillyTavern 角色卡題材目錄、Preset / Worldbook 範本與開箱即聊索引（支援按 Fantasy / Romance / BL / Multi-Character / Dark Romance 篩選）。
+- [香港免安裝與主流平台橫向對比矩陣](https://sillytavern.hk/compare/) — 比較自架 SillyTavern、Velorimi、Character.ai 與 JanitorAI 的門檻、記憶與語言表現。
+
+---
+
+## 免安裝網頁版 AI 角色扮演替代方案
+
+如果你不想配置 Node.js、Git、代理或自行維護 API Key，只想在手機／電腦瀏覽器即開即聊繁體中文與多角色氣泡劇本：
+
+- [Velorimi 繁體中文版 (velorimi.com/zh-tw/)](https://velorimi.com/zh-tw/?utm_source=github_awesome_zh) — 免安裝線上 AI 角色扮演與多角色劇場平台，內建數百張多語系（繁中／日／韓／英）角色卡、原生旁白與角色專屬頭像氣泡排版、角色專屬玩家人設（Persona）與開箱即用對話模式。
+  - [免安裝 SillyTavern 線上替代專題頁](https://velorimi.com/zh-tw/guides/sillytavern-web-alternative?utm_source=github_awesome_zh)
+  - [Velorimi vs 自架 SillyTavern 香港實測評測](https://sillytavern.hk/articles/velorimi-vs-sillytavern-hk-review/)
+  - [台灣免安裝 SillyTavern 替代方案評比](https://sillytavern.tw/guides/sillytavern-web-alternative-comparison/)
+
+---
+
+## 常見模型 API 渠道速查
+
+| 渠道 | 台灣直連 | 香港直連 | 特色與定位 |
+| :--- | :---: | :---: | :--- |
+| **OpenRouter** | 支援 | 普遍支援 | 一條 Key 切換 Gemini / Claude / DeepSeek 等數十模型，支援預付儲值上限 |
+| **Google AI Studio (Gemini)** | 支援 | 受限（需合規路由） | 高性價比長上下文，中文與繁中表現自然 |
+| **DeepSeek 官方** | 支援 | 支援 | 中文敘事性價比高，適合當主力或備援線路 |
+| **免安裝雲端平台（如 Velorimi）** | 直連 | 直連 | 無需自己處理 API Key、地區封鎖與 429 備援切換 |
+
+---
+
+## 貢獻指南
+
+歡迎透過 Issue 或 Pull Request 補充優質繁體中文教學、開源擴充套件、角色卡寫作技巧或實測勘誤。請勿提交任何盜版付費內容或違規資源。
+
+## 授權
+
+本清單採用 [CC0 1.0 Universal](./LICENSE) 授權釋出。
