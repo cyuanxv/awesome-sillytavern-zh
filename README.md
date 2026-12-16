@@ -9,7 +9,8 @@
 ## 目錄
 
 - [官方專案與文件](#官方專案與文件)
-- [台灣正體中文完整教學（安裝・API・角色卡）](#台灣正體中文完整教學安裝api角色卡)
+- [台灣正體中文完整文件庫（SillyTavern TW · 56 頁）](#台灣正體中文完整文件庫sillytavern-tw--56-頁)
+- [英文國際版完整手冊（SillyTavern UK · 56 頁）](#英文國際版完整手冊sillytavern-uk--56-頁)
 - [香港繁體中文專區（IP 區域限制・港幣實測・廣東話調教）](#香港繁體中文專區ip-區域限制港幣實測廣東話調教)
 - [角色卡、世界書與預設（Preset）資源索引](#角色卡世界書與預設preset資源索引)
 - [免安裝網頁版 AI 角色扮演替代方案](#免安裝網頁版-ai-角色扮演替代方案)
@@ -26,26 +27,50 @@
 
 ---
 
-## 台灣正體中文完整教學（安裝・API・角色卡）
+## 台灣正體中文完整文件庫（SillyTavern TW · 56 頁）
 
-由 [SillyTavern 台灣指南 (sillytavern.tw)](https://sillytavern.tw/) 維護的繁體中文結構化文件，涵蓋從零安裝到進階調教：
+由 [SillyTavern 台灣繁體中文文件庫 (sillytavern.tw)](https://sillytavern.tw/) 維護的 56 頁結構化文件（附 [`llms.txt`](https://sillytavern.tw/llms.txt) 全站索引），涵蓋從零安裝、API 串接、進階玩法到報錯排查：
 
-- **快速上手與本機安裝**
-  - [SillyTavern 是什麼？台灣新手完整入門導覽](https://sillytavern.tw/guides/what-is-sillytavern-tw-guide/)
+- **快速上手與本機部署**
+  - [SillyTavern 是什麼？台灣新手完整入門導覽](https://sillytavern.tw/guides/what-is-sillytavern-tw-guide/) · [10 分鐘快速上手](https://sillytavern.tw/getting-started/quickstart/)
   - [Windows 10 / 11 一鍵安裝與 Node.js / Git 避坑教學](https://sillytavern.tw/guides/windows-install-guide/)
   - [macOS（Apple Silicon M1–M5）安裝與啟動流程](https://sillytavern.tw/guides/macos-install-guide/)
-  - [Android Termux 與 iOS 手機玩法完整整理](https://sillytavern.tw/guides/mobile-termux-ios-guide/)
-  - [安裝與執行常見報錯排解（連接埠・依賴・API 錯誤）](https://sillytavern.tw/guides/common-errors-troubleshooting/)
-- **API 串接與省錢配置**
-  - [API 串接完整教學（OpenRouter / Gemini / DeepSeek）](https://sillytavern.tw/guides/api-connection-setup-guide/)
-  - [2026 免費與高性價比模型推薦清單](https://sillytavern.tw/guides/free-and-cheap-models-2026/)
+  - [Android Termux 與 iOS 遠端手機玩法完整攻略](https://sillytavern.tw/guides/mobile-termux-ios-guide/) · [Docker 與 Linux 伺服器部署](https://sillytavern.tw/install/docker-linux/)
+  - [更新與聊天紀錄備份教學](https://sillytavern.tw/guides/update-and-backup-guide/)
+- **API 串接、本機模型與省錢配置**
+  - [API 串接完整教學（OpenRouter / Gemini / Claude / DeepSeek）](https://sillytavern.tw/guides/api-connection-setup-guide/)
+  - [2026 免費與高性價比模型推薦清單](https://sillytavern.tw/guides/free-and-cheap-models-2026/) · [長篇聊天 Token 費用估算](https://sillytavern.tw/api-models/token-cost-budget/)
+  - [本機離線模型：Ollama 串接](https://sillytavern.tw/api-models/ollama-local/) · [KoboldCpp 載入 GGUF](https://sillytavern.tw/api-models/koboldcpp-local/)
   - [沒有 API Key 也沒有信用卡怎麼玩？免卡方案總整理](https://sillytavern.tw/guides/play-without-api-key-or-credit-card/)
-- **角色卡、世界書與預設**
-  - [PNG V2 / V3 角色卡下載、匯入與安全檢查](https://sillytavern.tw/guides/character-cards-download-and-import/)
+- **角色卡、世界書與進階功能**
+  - [PNG V2 / V3 角色卡下載、匯入與安全檢查](https://sillytavern.tw/guides/character-cards-download-and-import/) · [自製角色卡寫作指南](https://sillytavern.tw/features/character-card-writing/)
   - [世界書（Lorebook / World Info）關鍵詞觸發實戰](https://sillytavern.tw/guides/world-info-lorebook-guide/)
-  - [預設（Preset）與採樣參數基礎設定](https://sillytavern.tw/guides/prompt-preset-basics/)
+  - [預設（Preset）與採樣參數設定](https://sillytavern.tw/guides/prompt-preset-basics/) · [Regex 排版整理](https://sillytavern.tw/features/regex-formatting/)
   - [多人群聊（Group Chat）與玩家人設（Persona）教學](https://sillytavern.tw/guides/group-chat-and-persona-guide/)
+  - [長線記憶：Summarize 聊天摘要](https://sillytavern.tw/features/chat-summarize/) · [Vector Storage 向量檢索](https://sillytavern.tw/features/vector-storage/)
+- **常見報錯排查**
+  - [常見錯誤速查表](https://sillytavern.tw/guides/common-errors-troubleshooting/)（涵蓋 [401 金鑰驗證](https://sillytavern.tw/troubleshooting/error-401/)、[403 地區與權限](https://sillytavern.tw/troubleshooting/error-403/)、[429 頻率限制](https://sillytavern.tw/troubleshooting/error-429/)、[空白回覆與截斷](https://sillytavern.tw/troubleshooting/empty-reply/)、[繁中亂碼與簡繁混用](https://sillytavern.tw/troubleshooting/traditional-chinese/)）
 - **本機快速檢查清單**：見本庫 [`guides/tw-quickstart.md`](./guides/tw-quickstart.md)。
+
+---
+
+## 英文國際版完整手冊（SillyTavern UK · 56 頁）
+
+給習慣閱讀英文文件或查閱國際社群術語的玩家，由 [SillyTavern Docs & Handbook (sillytavern.uk)](https://sillytavern.uk/) 維護的 56 頁英文獨立手冊（附 [`llms.txt`](https://sillytavern.uk/llms.txt) 全站索引）：
+
+- **Getting Started & Installation**
+  - [What Is SillyTavern?](https://sillytavern.uk/getting-started/what-is-sillytavern/) · [10-Minute Quickstart](https://sillytavern.uk/getting-started/quickstart/) · [Architecture Overview](https://sillytavern.uk/getting-started/architecture/)
+  - [Windows Local Install](https://sillytavern.uk/install/windows/) · [macOS Apple Silicon & Intel](https://sillytavern.uk/install/macos/) · [Linux & Ubuntu](https://sillytavern.uk/install/linux/) · [Docker & Compose](https://sillytavern.uk/install/docker/)
+  - [Android Termux Guide](https://sillytavern.uk/install/android-termux/) · [iOS Remote Access & Mobile Web](https://sillytavern.uk/install/ios-remote-access/) · [Updating & Backing Up User Data](https://sillytavern.uk/install/update-backup/)
+- **API Providers, Local Models & Samplers**
+  - [Best API Providers for SillyTavern (2026)](https://sillytavern.uk/api-models/best-providers-2026/) · [Play Without an API Key](https://sillytavern.uk/getting-started/no-api-key/)
+  - [OpenRouter](https://sillytavern.uk/api-models/openrouter/) · [Google Gemini Free Tier](https://sillytavern.uk/api-models/gemini/) · [DeepSeek](https://sillytavern.uk/api-models/deepseek/) · [Anthropic Claude](https://sillytavern.uk/api-models/anthropic/) · [OpenAI GPT](https://sillytavern.uk/api-models/openai/)
+  - [Ollama Local Models](https://sillytavern.uk/api-models/ollama/) · [KoboldCpp & llama.cpp](https://sillytavern.uk/api-models/koboldcpp-llamacpp/) · [Context Size & Sampler Settings](https://sillytavern.uk/api-models/context-samplers/)
+- **Core Features & Troubleshooting**
+  - [Import PNG V2/V3 Cards](https://sillytavern.uk/features/character-card-import/) · [Write High-Quality Cards](https://sillytavern.uk/features/character-card-writing/) · [World Info Trigger Logic](https://sillytavern.uk/features/world-info/) · [Long-Term Vector Memory](https://sillytavern.uk/features/vector-memory/) · [Personas & Group Chats](https://sillytavern.uk/features/personas-group-chats/)
+  - [Error Code Cheat Sheet](https://sillytavern.uk/troubleshooting/error-codes/) · [Fix 429 Rate Limits](https://sillytavern.uk/troubleshooting/rate-limit-429/) · [Fix Context Overflow & Memory Loss](https://sillytavern.uk/troubleshooting/context-overflow/) · [CORS & LAN Access](https://sillytavern.uk/troubleshooting/cors-lan/)
+- **Platform Comparisons & Hosted Web Alternatives**
+  - [Compare Character Chat Platforms](https://sillytavern.uk/comparisons/) · [SillyTavern vs Character.ai (2026)](https://sillytavern.uk/guides/sillytavern-vs-character-ai/) · [SillyTavern vs JanitorAI (2026)](https://sillytavern.uk/guides/sillytavern-vs-janitor-ai/) · [Run SillyTavern Online Without Installing](https://sillytavern.uk/guides/sillytavern-online-without-installing/)
 
 ---
 
@@ -70,7 +95,7 @@
 ## 角色卡、世界書與預設（Preset）資源索引
 
 - [SillyTavern Store (sillytavern.store)](https://sillytavern.store/) — 英文與多語系 SillyTavern 角色卡題材目錄、Preset / Worldbook 範本與開箱即聊索引（支援按 Fantasy / Romance / BL / Multi-Character / Dark Romance 篩選）。
-- [SillyTavern UK Handbook (sillytavern.uk)](https://sillytavern.uk/) — 英文國際版 SillyTavern 安裝教學（Windows / macOS）、iPhone & Android 手機連線指南、2026 模型 API 成本試算與 Character.ai / JanitorAI 橫向比較手冊。
+- [SillyTavern UK Docs & Handbook (sillytavern.uk)](https://sillytavern.uk/) — 56 頁英文國際版完整手冊（詳見上方英文專區，涵蓋安裝、API、本機模型、世界書、401/403/429 排錯與平台比較）。
 - [香港免安裝與主流平台橫向對比矩陣](https://sillytavern.hk/compare/) — 比較自架 SillyTavern、Velorimi、Character.ai 與 JanitorAI 的門檻、記憶與語言表現。
 
 ---
