@@ -94,6 +94,7 @@
 
 ## 角色卡、世界書與預設（Preset）資源索引
 
+- [SillyTavern Cards 工具與索引 (sillytaverncards.com)](https://sillytaverncards.com/) — 純前端瀏覽器本地解析工具：[PNG V2 / V3 角色卡檢查器與中繼資料清除器](https://sillytaverncards.com/inspector/)、[Token 與上下文預算試算](https://sillytaverncards.com/token-calculator/)、角色卡規格指南與可免安裝試玩的精選卡片清單。
 - [SillyTavern Store (sillytavern.store)](https://sillytavern.store/) — 英文與多語系 SillyTavern 角色卡題材目錄、Preset / Worldbook 範本與開箱即聊索引（支援按 Fantasy / Romance / BL / Multi-Character / Dark Romance 篩選）。
 - [SillyTavern UK Docs & Handbook (sillytavern.uk)](https://sillytavern.uk/) — 56 頁英文國際版完整手冊（詳見上方英文專區，涵蓋安裝、API、本機模型、世界書、401/403/429 排錯與平台比較）。
 - [香港免安裝與主流平台橫向對比矩陣](https://sillytavern.hk/compare/) — 比較自架 SillyTavern、Velorimi、Character.ai 與 JanitorAI 的門檻、記憶與語言表現。
